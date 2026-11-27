@@ -1,6 +1,17 @@
-# Dev environment
+# Environment files
 .env
+.env.*
+!.env.example
 
 # Build files
 bin
 ssh-bot*
+
+# Local device inventory and SSH host keys
+/data/
+
+# Local build and test artifacts
+/artifacts/
+
+# Local backup files
+*.bak
